@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Image/testToolIcon.png</file>
+        <file>Image/server.png</file>
+    </qresource>
+</RCC>
